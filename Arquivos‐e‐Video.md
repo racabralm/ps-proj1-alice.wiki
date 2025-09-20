@@ -1,4 +1,4 @@
-# 3. Arquivos e Vídeo Final
+# Arquivos e Vídeo Final
 
 ## Arquivo do Projeto Alice (.a3p)
 O arquivo final do nosso projeto de animação, "O Vigilante da Floresta", pode ser baixado no link abaixo.
