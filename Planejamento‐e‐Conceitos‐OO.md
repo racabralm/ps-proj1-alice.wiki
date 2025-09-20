@@ -1,1 +1,36 @@
-...
+# Planejamento Técnico e Conceitos de OO
+
+## Diagrama UML de Classes
+*[INSERIR A IMAGEM DO SEU DIAGRAMA UML AQUI]*
+
+---
+
+## Conceitos de Orientação a Objetos Aplicados
+
+### Abstração e Encapsulamento
+* **Definição:** [BREVE DESCRIÇÃO DO CONCEITO]
+* **Aplicação no Projeto:** [EXPLICAR ONDE O CONCEITO FOI USADO. Ex: O objeto Trovão tem um método .derrubarPedras(). A complexidade do movimento está encapsulada, nós apenas chamamos a ação.]
+
+### Herança
+* **Definição:** [BREVE DESCRIÇÃO DO CONCEITO]
+* **Aplicação no Projeto:** [EXPLICAR ONDE O CONCEITO FOI USADO. Ex: Criamos uma classe AnimalDaFloresta da qual Juma, Tico e Trovão herdam métodos básicos como .mover().]
+
+### Polimorfismo
+* **Definição:** [BREVE DESCRIÇÃO DO CONCEITO]
+* **Aplicação no Projeto:** [EXPLICAR ONDE O CONCEITO FOI USADO. Ex: O método .emitirSom() funciona de forma diferente para cada animal, mesmo sendo o mesmo método.]
+
+### Modularização
+* **Definição:** [BREVE DESCRIÇÃO DO CONCEITO]
+* **Aplicação no Projeto:** [EXPLICAR ONDE O CONCEITO FOI USADO. Ex: Dividimos o código em módulos, como os métodos de cada personagem e os procedimentos de cada cena, para organizar o projeto.]
+
+### Hierarquia e Tipos
+* **Definição:** [BREVE DESCRIÇÃO DO CONCEITO]
+* **Aplicação no Projeto:** [EXPLICAR ONDE O CONCEITO FOI USADO. Ex: A estrutura de classes com AnimalDaFloresta como base e as espécies como subclasses cria uma hierarquia de tipos.]
+
+### Persistência de Estado do Objeto
+* **Definição:** [BREVE DESCRIÇÃO DO CONCEITO]
+* **Aplicação no Projeto:** [EXPLICAR ONDE O CONCEITO FOI USADO. Ex: O estado dos tratores (ligado/desligado) ou a posição das pedras (na estrada/fora da estrada) persiste entre as cenas e interações.]
+
+### Concorrência
+* **Definição:** [BREVE DESCRIÇÃO DO CONCEITO]
+* **Aplicação no Projeto:** [EXPLICAR ONDE O CONCEITO FOI USADO. Ex: Na Cena 3, usamos o bloco "do together" no Alice para que as ações de Tico (esconder as chaves) e Trovão (derrubar as pedras) acontecessem ao mesmo tempo (de forma concorrente).]
