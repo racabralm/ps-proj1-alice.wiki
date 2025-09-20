@@ -16,6 +16,6 @@ Este projeto consiste na criação de uma animação 3D utilizando o software Al
 
 ## Índice da Documentação
 
-* **[1. Storyboard Detalhado](Storyboard)**
-* **[2. Planejamento Técnico e Conceitos de OO](Planejamento-e-Conceitos-OO)**
-* **[3. Arquivos e Vídeo Final](Arquivos-e-Video)**
+* **[Storyboard Detalhado](Storyboard)**
+* **[Planejamento Técnico e Conceitos de OO](Planejamento-e-Conceitos-OO)**
+* **[Arquivos e Vídeo Final](Arquivos-e-Video)**
