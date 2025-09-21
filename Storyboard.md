@@ -37,12 +37,12 @@
 
 #### **Cena 4: O Coração da Floresta**
 
-* **Ações:** Durante o passeio, cada animal faz um discurso emocionante para convencer o Lobo e o Curupira. Tico destaca a beleza das flores, Trovão fala sobre a força das árvores, e Juma explica a interconexão de todos os seres vivos.
+* **Ações:** Durante o passeio, os animais fazem um discurso emocional para convencer o Lobo e o Curupira. O trio se reveza nas falas, revelando a interdependência de todos os seres vivos na floresta.
 
 <img width="1280" height="719" alt="os_vigilantes_da_floresta-5" src="https://github.com/user-attachments/assets/5ba5adb9-8cdb-4f21-b365-cc8f6341e91b" />
 
 #### **Cena 5: A Redenção**
 
-* **Ações:** O Lobo e o Curupira, tocados pelas palavras, se arrependem. Com a ajuda dos outros animais, eles retiram todo o lixo do rio, restaurando a saúde do local.
+* **Ações:** O Lobo e o Curupira, tocados pelas palavras, se arrependem e retiram todo o lixo do rio, restaurando a saúde do local.
 
 <img width="1280" height="719" alt="os_vigilantes_da_floresta-6" src="https://github.com/user-attachments/assets/7795e4f4-17a2-46a7-8331-366ca1a20659" />
