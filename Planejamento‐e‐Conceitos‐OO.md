@@ -7,7 +7,7 @@
 
 ## Conceitos de Orientação a Objetos Aplicados
 
-* **[Link para Assistir ao Vídeo](https://youtu.be/2JheGfszlKM)**
+**[Link para Assistir ao Vídeo](https://youtu.be/2JheGfszlKM)**
 
 ### Abstração e Encapsulamento
 * **Definição:** [BREVE DESCRIÇÃO DO CONCEITO]
