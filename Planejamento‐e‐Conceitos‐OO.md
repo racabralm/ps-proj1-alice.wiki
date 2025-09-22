@@ -7,6 +7,8 @@
 
 ## Conceitos de Orientação a Objetos Aplicados
 
+* **[Link para Assistir ao Vídeo](https://youtu.be/2JheGfszlKM)**
+
 ### Abstração e Encapsulamento
 * **Definição:** [BREVE DESCRIÇÃO DO CONCEITO]
 * **Aplicação no Projeto:** [EXPLICAR ONDE O CONCEITO FOI USADO. Ex: O objeto Trovão tem um método .derrubarPedras(). A complexidade do movimento está encapsulada, nós apenas chamamos a ação.]
